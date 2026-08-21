@@ -1,0 +1,13 @@
+{
+  "name": "with-anime-girl",
+  "owner": {
+    "name": "chung"
+  },
+  "plugins": [
+    {
+      "name": "with-anime-girl",
+      "source": "./plugins/with-anime-girl",
+      "description": "모든 응답을 카와이 애니 소녀 말투로! 11종 캐릭터 아키타입 + 랜덤 가챠 모드 UwU"
+    }
+  ]
+}
