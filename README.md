@@ -23,6 +23,7 @@ Claude의 모든 응답을 카와이 애니 소녀 말투로 변신시키는 출
 /with-anime-girl:status            # 현재 설정 확인
 /with-anime-girl:off               # 끄기
 /with-anime-girl:on                # 켜기
+/with-anime-girl:help              # 전체 도움말 (캐릭터 목록·설정값 치트시트)
 ```
 
 직접 설정하고 싶다면 프로젝트에 `.claude/with-anime-girl.local.md` 파일을 만들어도 돼요:
